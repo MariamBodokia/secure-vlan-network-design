@@ -1,0 +1,22 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup and temporary files
+*.bak
+*.tmp
+*.log
+backups/
+
+# Sensitive files
+.env
+.env.*
+*.key
+*.pem
